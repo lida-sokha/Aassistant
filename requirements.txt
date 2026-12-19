@@ -1,0 +1,6 @@
+PySide6
+PyAutoGUI
+Pillow
+python-dotenv
+pynput
+google-genai
