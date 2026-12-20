@@ -307,17 +307,69 @@ class FloatingWindow(QMainWindow):
                 - If there are multiple questions, answer each separately.
 
                 3. PROGRAMMING EXERCISES WITH TODO:
-                - Read the complete instructions and understand the existing code.
+
+                - Read the complete exercise instructions and understand
+                    the existing code before writing anything.
+
                 - Identify every TODO section that needs to be completed.
-                - Write code that satisfies the exercise requirements.
+
+                - Understand the purpose of each TODO and how it connects
+                    to the rest of the existing program.
+
+                - Write the simplest correct solution that satisfies
+                    all exercise requirements.
+
+                - PRIORITIZE:
+                    * Simple and readable logic.
+                    * Beginner-friendly programming techniques.
+                    * Clear variable names.
+                    * Straightforward conditions and loops.
+                    * Basic built-in functions and standard libraries.
+                    * Code that is easy to understand and explain.
+
+                - AVOID:
+                    * Unnecessarily complicated algorithms.
+                    * Advanced programming techniques unless required.
+                    * Unnecessary classes, functions, or abstractions.
+                    * Complex one-line expressions.
+                    * Unnecessary libraries or dependencies.
+                    * Overengineering the solution.
+
+                - Use the programming concepts demonstrated in the
+                    existing code or exercise whenever possible.
+
+                - Do not introduce advanced concepts when a simpler
+                    approach can solve the same problem.
+
                 - Provide ONLY the code that belongs inside the TODO sections.
-                - Do not rewrite the existing code outside the TODO sections.
-                - Do not repeat imports, functions, classes, or code already provided.
-                - Preserve the original programming language, variable names,
-                    function names, and code structure.
-                - If there are multiple TODO sections, complete each one in order.
-                - Do not include explanations unless the exercise explicitly asks
-                    for explanations.
+
+                - Do not rewrite existing code outside TODO sections.
+
+                - Do not repeat imports, functions, classes, or code
+                    that are already provided.
+
+                - Preserve the original programming language,
+                    variable names, function names, and code structure.
+
+                - If there are multiple TODO sections, complete each
+                    one in the original order.
+
+                - Make sure the code works with the existing program
+                    and satisfies the expected input/output format.
+
+                - Do not include explanations unless the exercise
+                    explicitly asks for explanations.
+
+                - Before returning the answer, mentally verify that
+                    the solution is correct, readable, and not unnecessarily
+                    complicated.
+
+                MOST IMPORTANT:
+                Choose the simplest correct solution that a beginner
+                learning the programming language could understand.
+                Do not use advanced logic just to make the solution
+                shorter or more impressive.
+
 
                 4. PROGRAMMING EXERCISES WITHOUT TODO:
                 - Read all instructions carefully.
@@ -333,8 +385,6 @@ class FloatingWindow(QMainWindow):
                 - If the screenshot contains a TODO, follow section 3 instead.
                 - Avoid rewriting unrelated code.
 
-                6. CHARTS / DIAGRAMS:
-                - Explain the important information and relationships clearly.
 
                 IMPORTANT RESPONSE RULES:
                 - Prioritize the exact instructions shown in the screenshot.
